@@ -1,8 +1,8 @@
-name: Update Daily Tech News
+name: Update Daily AI News
 
 on:
   schedule:
-    - cron: "0 0 * * *" # 毎日 09:00 JST
+    - cron: "0 23 * * *" # 毎日 08:00 JST（UTC 23:00）
   workflow_dispatch:
 
 permissions:
@@ -18,7 +18,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate news page
+      - name: Generate AI news page
         run: python scripts/build_news.py
       - name: Commit and push
         run: |
@@ -28,6 +28,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to publish"
           else
-            git commit -m "Update daily tech news"
+            git commit -m "Update daily AI news"
             git push
           fi
