@@ -50,15 +50,28 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0}
 <main>
 <div class="section-head"><h2>今日のAIニュース</h2><small>2026年12月2日</small></div>
 <article class="article">
-<div class="article-visual" role="img" aria-label="AIモデルとニューラルネットワークをイメージした抽象イラスト">
-<svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<defs><linearGradient id="modelBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142c4b"/><stop offset="1" stop-color="#426d91"/></linearGradient><linearGradient id="modelGlow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#70e1d1"/><stop offset="1" stop-color="#a6c7ff"/></linearGradient></defs>
-<rect width="760" height="220" fill="url(#modelBg)"/><circle cx="590" cy="105" r="115" fill="#8eddd8" opacity=".09"/><circle cx="590" cy="105" r="78" fill="none" stroke="#9edfdc" stroke-opacity=".28"/><circle cx="590" cy="105" r="48" fill="none" stroke="#9edfdc" stroke-opacity=".38"/>
-<g stroke="#8eddd8" stroke-opacity=".45" stroke-width="1.5"><path d="M420 55L510 35 590 72 680 43M420 55L500 112 590 72 680 145M420 165L500 112 590 150 680 145M510 35L590 150M500 112L680 43"/></g>
-<g fill="url(#modelGlow)"><circle cx="420" cy="55" r="6"/><circle cx="420" cy="165" r="6"/><circle cx="510" cy="35" r="7"/><circle cx="500" cy="112" r="9"/><circle cx="590" cy="72" r="10"/><circle cx="590" cy="150" r="7"/><circle cx="680" cy="43" r="6"/><circle cx="680" cy="145" r="8"/></g>
-<g fill="#fff" opacity=".9" font-family="system-ui,sans-serif"><text x="46" y="83" font-size="12" letter-spacing="3">AI RESEARCH / MODEL SAFETY</text><text x="46" y="125" font-size="27" font-weight="700">能力の進化と、</text><text x="46" y="160" font-size="27" font-weight="700">安全性の両立へ。</text></g>
-</svg>
-</div>
+<div class="article-visual" role="img" aria-label="AIモデルの開発と安全性確認の流れを示す図">
+<svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="researchBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102b48"/><stop offset="1" stop-color="#286b78"/></linearGradient></defs>
+<rect width="760" height="250" rx="14" fill="url(#researchBg)"/>
+<text x="34" y="37" fill="#a8e8df" font-size="13" font-weight="700" letter-spacing="2">AI MODEL DEVELOPMENT</text>
+<g font-family="system-ui,sans-serif">
+<rect x="34" y="73" width="190" height="112" rx="12" fill="#ffffff" fill-opacity=".10" stroke="#8ddbd2"/>
+<text x="129" y="111" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">事前学習</text>
+<text x="129" y="139" text-anchor="middle" fill="#c8e5e5" font-size="12">大量データから学習</text>
+<text x="129" y="160" text-anchor="middle" fill="#c8e5e5" font-size="11">基礎モデルを構築</text>
+<path d="M230 129h48m-10-8 10 8-10 8" stroke="#b4e9e1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="285" y="73" width="190" height="112" rx="12" fill="#ffffff" fill-opacity=".10" stroke="#8ddbd2"/>
+<text x="380" y="111" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">安全性評価</text>
+<text x="380" y="139" text-anchor="middle" fill="#c8e5e5" font-size="12">悪用・脆弱性を検証</text>
+<text x="380" y="160" text-anchor="middle" fill="#c8e5e5" font-size="11">危険な挙動を抑制</text>
+<path d="M481 129h48m-10-8 10 8-10 8" stroke="#b4e9e1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="536" y="73" width="190" height="112" rx="12" fill="#ffffff" fill-opacity=".10" stroke="#8ddbd2"/>
+<text x="631" y="111" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">公開・運用</text>
+<text x="631" y="139" text-anchor="middle" fill="#c8e5e5" font-size="12">監視と改善を継続</text>
+<text x="631" y="160" text-anchor="middle" fill="#c8e5e5" font-size="11">安全な利用につなげる</text>
+<text x="380" y="222" text-anchor="middle" fill="#b7d6dc" font-size="12">性能だけでなく、安全性を確認する工程も重要</text>
+</g></svg></div>
 <div class="meta"><span class="pill">AI業界・安全性</span><span>2026.11.30</span><span>Anthropic</span></div>
 <h3>Anthropic、次期AIモデルの学習開始を少なくとも6週間延期</h3>
 <p><strong>何が起きた？</strong><br>Anthropicは次期モデルの事前学習開始を2026年11月から2027年1月へ延期すると発表しました。モデルの重みを保護するセキュリティ強化と、人間の意図に沿って動作させるための調整を進めることが理由です。</p>
@@ -69,16 +82,32 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0}
 <a class="source" href="https://apnews.com/article/ef0593546fb705014b86591e35887f81" target="_blank" rel="noopener">出典：Associated Press ↗</a>
 </article>
 <article class="article">
-<div class="article-visual" role="img" aria-label="AIコーディングアシスタントとコードエディタをイメージした抽象イラスト">
-<svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<defs><linearGradient id="codeBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26345c"/><stop offset="1" stop-color="#675b9a"/></linearGradient><linearGradient id="codeGlow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#79e5d4"/><stop offset="1" stop-color="#c3a8ff"/></linearGradient></defs>
-<rect width="760" height="220" fill="url(#codeBg)"/><circle cx="605" cy="108" r="105" fill="#c5b2ff" opacity=".10"/>
-<rect x="425" y="37" width="275" height="146" rx="12" fill="#17233e" stroke="#a8a1df" stroke-opacity=".6"/><path d="M425 66H700" stroke="#a8a1df" stroke-opacity=".35"/><circle cx="445" cy="52" r="4" fill="#ff9f9f"/><circle cx="460" cy="52" r="4" fill="#f8d27b"/><circle cx="475" cy="52" r="4" fill="#8fe0c6"/>
-<g stroke-linecap="round" stroke-width="5" opacity=".9"><path d="M451 89h42" stroke="#8fe0c6"/><path d="M464 106h91" stroke="#c0a9ff"/><path d="M451 123h62" stroke="#8fe0c6"/><path d="M464 140h112" stroke="#c0a9ff"/><path d="M451 157h74" stroke="#8fe0c6"/></g>
-<g transform="translate(625 105)"><circle r="28" fill="url(#codeGlow)"/><path d="M-11 -3l8 8 15-17" fill="none" stroke="#26345c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -48v-12M0 48v12M48 0h12M-48 0h-12" stroke="#d8d0ff" stroke-width="2" stroke-linecap="round"/></g>
-<g fill="#fff" opacity=".92" font-family="system-ui,sans-serif"><text x="46" y="83" font-size="12" letter-spacing="3">AI DEVELOPER TOOLS</text><text x="46" y="125" font-size="27" font-weight="700">AIがコードを書く。</text><text x="46" y="160" font-size="27" font-weight="700">開発の進め方も変わる。</text></g>
-</svg>
-</div>
+<div class="article-visual" role="img" aria-label="JetBrains系IDEとAIコーディングアシスタントの画面イメージ">
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="ideBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25334f"/><stop offset="1" stop-color="#514b78"/></linearGradient></defs>
+<rect width="760" height="300" rx="14" fill="url(#ideBg)"/>
+<rect x="25" y="25" width="710" height="250" rx="10" fill="#151d2d" stroke="#8492b7" stroke-opacity=".7"/>
+<rect x="25" y="25" width="710" height="31" rx="10" fill="#29364e"/>
+<circle cx="44" cy="40" r="4" fill="#f28d91"/><circle cx="59" cy="40" r="4" fill="#eac36f"/><circle cx="74" cy="40" r="4" fill="#7dd5ae"/>
+<text x="96" y="44" fill="#dce5f5" font-size="11" font-family="system-ui,sans-serif">Project · ApplicationService.java</text>
+<rect x="25" y="56" width="38" height="219" fill="#202b40"/>
+<text x="43" y="83" text-anchor="middle" fill="#a9b7d0" font-size="11">⌘</text><text x="43" y="111" text-anchor="middle" fill="#a9b7d0" font-size="11">▤</text>
+<rect x="63" y="56" width="400" height="219" fill="#182337"/>
+<g font-family="monospace" font-size="12">
+<g fill="#7788a6" text-anchor="end"><text x="88" y="88">1</text><text x="88" y="111">2</text><text x="88" y="134">3</text><text x="88" y="157">4</text><text x="88" y="180">5</text><text x="88" y="203">6</text><text x="88" y="226">7</text></g>
+<text x="104" y="88" fill="#c792ea">public class</text><text x="196" y="88" fill="#e5edf9"> ApplicationService {</text>
+<text x="120" y="111" fill="#82c9a8">  public Result</text><text x="221" y="111" fill="#e5edf9"> apply(Request request) {</text>
+<text x="137" y="134" fill="#c792ea">    validate</text><text x="207" y="134" fill="#e5edf9">(request);</text>
+<text x="137" y="157" fill="#82c9a8">    return</text><text x="193" y="157" fill="#e5edf9"> applicationService.execute(request);</text>
+<text x="120" y="180" fill="#e5edf9">  }</text><text x="104" y="203" fill="#e5edf9">}</text>
+</g>
+<rect x="463" y="56" width="272" height="219" fill="#222d43"/>
+<text x="483" y="82" fill="#c8b8ff" font-size="13" font-weight="700" font-family="system-ui,sans-serif">AI Assistant</text>
+<rect x="480" y="96" width="238" height="64" rx="7" fill="#303d59"/>
+<text x="493" y="118" fill="#e8edf8" font-size="11" font-family="system-ui,sans-serif">この処理のテストケースを</text><text x="493" y="137" fill="#e8edf8" font-size="11" font-family="system-ui,sans-serif">追加して。</text>
+<rect x="480" y="171" width="238" height="76" rx="7" fill="#344b56" stroke="#75cbb9" stroke-opacity=".6"/>
+<text x="493" y="193" fill="#a9e7d7" font-size="11" font-family="system-ui,sans-serif">提案：JUnitテストを追加</text><text x="493" y="213" fill="#d9e8e7" font-size="10" font-family="system-ui,sans-serif">正常系・入力不正・例外系を</text><text x="493" y="229" fill="#d9e8e7" font-size="10" font-family="system-ui,sans-serif">確認できます。</text>
+</svg></div>
 <div class="meta"><span class="pill">AI開発・ツール</span><span>2026.11.30</span><span>GitHub Copilot</span></div>
 <h3>GitHub Copilot、JetBrains向けに定期実行タスクなどを追加</h3>
 <p><strong>何が起きた？</strong><br>GitHubはJetBrains向けCopilotのアップデートを発表。定期実行タスクのプレビュー、モデル選択の拡張、CopilotアプリとIDE間のセッション連携などを追加しました。</p>
@@ -87,6 +116,37 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0}
 <h4>Java開発での活用例</h4>
 <p>定期的なコードレビュー、テスト不足箇所の洗い出し、Maven依存関係の確認など、繰り返し発生する作業の補助が考えられます。AIの変更内容は必ず差分とテスト結果を人間が確認しましょう。</p>
 <a class="source" href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/" target="_blank" rel="noopener">出典：GitHub公式 ↗</a>
+</article>
+
+<article class="article">
+<div class="meta"><span class="pill">技術図解</span><span>参考イメージ</span><span>MCP</span></div>
+<h3>MCPの仕組み：AIアプリと外部ツールをつなぐ</h3>
+<p>ニュースの理解に役立つ参考図です。MCPでは、AIアプリ側のホストがクライアントを通じてMCPサーバーと通信し、外部のデータやツールを利用します。</p>
+<div class="article-visual" role="img" aria-label="MCPホスト、クライアント、サーバー、外部ツールの接続構成図">
+<svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="mcpBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123b50"/><stop offset="1" stop-color="#236e70"/></linearGradient></defs>
+<rect width="760" height="270" rx="14" fill="url(#mcpBg)"/>
+<g font-family="system-ui,sans-serif">
+<rect x="28" y="62" width="205" height="145" rx="12" fill="#ffffff" fill-opacity=".11" stroke="#9be1d4" stroke-width="1.5"/>
+<text x="130" y="91" text-anchor="middle" fill="#b7f1e5" font-size="13" font-weight="700">MCP HOST</text>
+<text x="130" y="125" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">AIアプリ</text>
+<text x="130" y="153" text-anchor="middle" fill="#d2e9e8" font-size="12">例：IDE / デスクトップAI</text>
+<rect x="55" y="169" width="150" height="25" rx="6" fill="#a5e7dc" fill-opacity=".18"/><text x="130" y="186" text-anchor="middle" fill="#eafffa" font-size="11">MCP Client</text>
+<path d="M235 134h75m-11-8 11 8-11 8" stroke="#c1f4e8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="273" y="116" text-anchor="middle" fill="#d5f6ef" font-size="10">MCP protocol</text>
+<rect x="316" y="62" width="180" height="145" rx="12" fill="#ffffff" fill-opacity=".11" stroke="#9be1d4" stroke-width="1.5"/>
+<text x="406" y="91" text-anchor="middle" fill="#b7f1e5" font-size="13" font-weight="700">MCP SERVER</text>
+<text x="406" y="128" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">接続先</text>
+<text x="406" y="155" text-anchor="middle" fill="#d2e9e8" font-size="12">Tools / Resources</text>
+<text x="406" y="181" text-anchor="middle" fill="#d2e9e8" font-size="11">機能やデータを公開</text>
+<path d="M498 134h68m-11-8 11 8-11 8" stroke="#c1f4e8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="572" y="62" width="160" height="145" rx="12" fill="#ffffff" fill-opacity=".11" stroke="#9be1d4" stroke-width="1.5"/>
+<text x="652" y="91" text-anchor="middle" fill="#b7f1e5" font-size="13" font-weight="700">外部システム</text>
+<g fill="#fff" font-size="12" text-anchor="middle"><text x="652" y="124">ファイル</text><text x="652" y="150">データベース</text><text x="652" y="176">API / ツール</text></g>
+<text x="380" y="242" text-anchor="middle" fill="#d5f6ef" font-size="12">AIアプリが、共通の接続方式で外部機能を利用できる</text>
+</g></svg></div>
+<h4>押さえるポイント</h4>
+<p>MCPサーバーは外部機能を提供する側、MCPクライアントはAIアプリとサーバーの間をつなぐ側です。接続できることと、何でも安全に実行してよいことは別なので、権限や実行確認が重要です。</p>
 </article>
 </main>
 <aside class="side">
