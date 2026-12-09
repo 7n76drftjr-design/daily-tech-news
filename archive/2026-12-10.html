@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f7fb"><title>AIニュース｜2026年12月10日</title>
+<style>
+:root{color-scheme:light;--bg:#f4f7fb;--panel:#fff;--line:#dce4ee;--text:#182538;--muted:#64748b;--accent:#087f8c;--blue:#2458a6;--green:#14734b;--amber:#9a5b08}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.85 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:900px;margin:auto;padding:22px 20px 64px}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);padding:8px 0 18px;display:flex;justify-content:space-between}.brand{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--text)}.brand b{color:var(--accent)}.back{font-size:13px}
+.hero{padding:42px 0 24px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.16em}.hero h1{font-size:clamp(29px,5vw,42px);line-height:1.3;margin:10px 0}.meta{color:var(--muted);font-size:13px}.lead{font-size:16px;max-width:760px;color:#42536a}
+.summary{background:#eaf3f5;border-radius:14px;padding:17px 20px;margin:22px 0}.summary strong{color:#17636b}.summary ul{margin:8px 0 0;padding-left:20px}
+h2{font-size:21px;margin:32px 0 12px}.news{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin:14px 0;box-shadow:0 3px 12px rgba(24,37,56,.035)}.news h3{font-size:19px;line-height:1.5;margin:8px 0}.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.badge{font-size:11px;font-weight:800;border-radius:99px;padding:3px 9px;background:#fff0d8;color:var(--amber)}.badge.high{background:#e5f3eb;color:var(--green)}.date{font-size:12px;color:var(--muted)}.news p{margin:10px 0}.news h4{font-size:14px;margin:18px 0 2px;color:#334b63}.impact{background:#f4f8fb;border-left:3px solid var(--accent);padding:10px 14px;margin-top:12px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}td,th{border-bottom:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}th{color:var(--muted);width:28%}
+.end{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px;margin-top:28px}.end li{margin:7px 0}footer{text-align:center;color:var(--muted);font-size:12px;padding:30px 0}
+@media(max-width:600px){.wrap{padding:16px 14px 45px}.news{padding:17px}.news h3{font-size:17px}th{width:31%}}
+</style></head><body><main class="wrap">
+<header><a class="brand" href="../"><b>AI</b> / DAILY NEWS</a><a class="back" href="../">← ニュース一覧</a></header>
+<section class="hero"><div class="eyebrow">DAILY BRIEFING · THURSDAY</div><h1>AIニュース</h1><div class="meta">2026年12月10日（木）｜前回配信以降の更新を中心に厳選</div><p class="lead">今日は、AIが「質問に答える道具」から「チームの一員として仕事を進める仕組み」へ移る動きが目立ちます。特に、複数の業務システムをまたぐエージェントと、その権限・共有・監査の設計が重要になっています。</p></section>
+<div class="summary"><strong>今日の注目テーマ</strong><ul><li>GoogleがGeminiエージェントを企業向けにグローバル展開。外部モデルや業務システムとの連携も拡大。</li><li>AnthropicがClaudeの共有Artifactsを探して再利用できる「Explore」をベータ公開。</li><li>Perplexityが複数のAI Teammatesと人間が同じプロジェクトで共同作業できる機能を発表。</li></ul></div>
+<h2>🏢 企業向けAIエージェント</h2>
+<article class="news"><div class="chips"><span class="badge high">重要度：高</span><span class="date">公開日：2026年12月9日</span></div><h3>Google、Geminiエージェントを企業向けに世界展開。専用エージェント「Minis」も導入へ</h3>
+<p><b>何が起きた？</b><br>Google Cloudは、業務向けGeminiエージェントの提供を世界中の企業へ拡大しました。Gmail、Docs、ChatなどのWorkspaceに加え、Jira、Microsoft 365、Salesforce、ServiceNow、Slackなどの業務システムとも連携します。定型業務を担当する小型の専用エージェント「Minis」もプレビュー提供され、AnthropicのClaudeモデルも選択可能です。Minisには個別のID、担当者、権限範囲、操作監査、人間の承認ポイントを設ける設計が示されています。</p>
+<h4>なぜ重要？</h4><p>AIエージェントの競争軸が、モデル単体の賢さだけでなく「社内データや複数サービスを安全につなぎ、仕事を最後まで実行できるか」に広がっています。またGoogleの基盤上で他社モデルも選べるため、企業は用途ごとにモデルを使い分けやすくなります。</p>
+<h4>エンジニア実務への影響</h4><p>Java/SpringのAPIや社内システムをAIエージェントから呼び出す場合、APIを用意するだけでは不十分です。誰の権限で実行するか、読み取りと更新を分けるか、実行前に人の承認を挟むか、操作ログを残すかが設計課題になります。MCPなどのコネクターを使う場合も、接続先の権限を最小限にすることが重要です。</p>
+<div class="impact"><b>実務での例：</b>問い合わせ内容をエージェントが調査し、Spring APIから申請状況を取得。回答案までは自動生成し、申請内容の変更や確定処理は担当者の承認後に実行する。</div>
+<h4>今後の注目点</h4><p>Minisの一般提供時期、対応する外部サービス、料金体系、誤操作時の責任分界、監査ログの粒度に注目です。</p>
+<p>情報源：<a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent" target="_blank" rel="noopener">Google Cloud公式発表（12月9日）</a> ／ <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" target="_blank" rel="noopener">Google CEOによる説明</a></p></article>
+<h2>🧩 AI成果物の共有・共同作業</h2>
+<article class="news"><div class="chips"><span class="badge">重要度：中</span><span class="date">公開日：2026年12月9日</span></div><h3>Anthropic、ClaudeのArtifactsを社内で検索・再利用できる「Explore」をベータ公開</h3>
+<p><b>何が起きた？</b><br>ClaudeのExploreページで、同僚が共有したダッシュボードや計算ツールなどのArtifactsを検索し、そのまま利用したり、自分用コピーを作ってClaudeと変更したりできるようになりました。WebとデスクトップでTeamおよびEnterprise向けにベータ提供されています。Enterpriseでは組織管理者による有効化が必要です。</p>
+<h4>なぜ重要？</h4><p>個人がAIで作った小さな業務ツールを、チーム内で再利用する流れを後押しします。同じような集計画面や計算ツールを各自が作り直す手間を減らせます。一方、Artifactsが参照するデータや保存情報の共有範囲には注意が必要です。</p>
+<h4>エンジニア実務への影響</h4><p>開発チームで、ログ確認用の簡易ダッシュボード、テストデータ生成補助、障害調査のチェックリストなどを試作し、使えるものを共有する運用が考えられます。ただし、本番データや認証情報を含めず、コピー後の保守担当・更新責任を明確にする必要があります。</p>
+<h4>今後の注目点</h4><p>Artifactsの権限継承、共有データの扱い、組織管理者が利用状況を把握する機能、一般提供への移行に注目です。</p>
+<p>情報源：<a href="https://claude.com/changelog/explore-is-now-in-beta" target="_blank" rel="noopener">Anthropic公式Changelog（12月9日）</a> ／ <a href="https://claude.com/resources/articles/explore-artifacts" target="_blank" rel="noopener">Anthropic公式解説</a></p></article>
+<article class="news"><div class="chips"><span class="badge">重要度：中</span><span class="date">公開日：2026年12月9日</span></div><h3>Perplexity、複数のAI Teammatesと人間が同じプロジェクトで共同編集できる機能を発表</h3>
+<p><b>何が起きた？</b><br>Perplexityは、同僚と複数のAI Teammatesを一つのProjectに参加させ、同じ成果物を編集しながら作業を進められる機能を発表しました。個々のAIに別々の依頼を出すだけでなく、共有プロジェクト上で調査や成果物作成を進める方向です。</p>
+<h4>なぜ重要？</h4><p>AIエージェントが個人のチャット相手から、チームの共同作業環境へ近づいています。作業の引き継ぎや成果物の統合を、会話履歴の受け渡しに頼らず行えるかがポイントです。</p>
+<h4>エンジニア実務への影響</h4><p>例えば、1つのプロジェクトで「仕様調査」「テスト観点の洗い出し」「既存コードの調査」を別々のエージェントに担当させ、同じ成果物に集約する使い方が考えられます。ただし、出力の整合性確認や最終レビューは人が担う必要があります。</p>
+<h4>今後の注目点</h4><p>複数エージェントが同じファイルを編集した場合の競合処理、変更履歴、担当範囲、承認フローが実務利用の鍵です。</p>
+<p>情報源：<a href="https://www.perplexity.ai/hub/blog/teammates-now-work-together" target="_blank" rel="noopener">Perplexity公式発表</a>（12月9日）</p></article>
+<h2>📌 今日の重要ポイント3つ</h2><section class="end"><ol><li><b>AIエージェントは「実行権限の設計」が重要に。</b> API連携だけでなく、最小権限・承認・監査ログをセットで考える。</li><li><b>AIで作った成果物をチームで再利用する流れ。</b> 個人の便利ツールを共有資産にする一方、データ範囲と保守責任を決める。</li><li><b>複数エージェントの協業が進む。</b> 調査やテスト観点の分担に期待できるが、統合・検証・最終判断は人が行う。</li></ol></section>
+<p class="meta" style="margin-top:22px">※公開日と内容は各社の公式発表を基準に確認。今日は確認可能な一次情報を中心に3件を掲載しました。市場全体の動向を網羅した一覧ではありません。</p>
+<footer>DAILY AI NEWS · 2026.12.10</footer></main></body></html>
