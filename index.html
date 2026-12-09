@@ -4,77 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f4f7fb">
-<meta name="description" content="AIの最新ニュースを背景や実務への影響とともに解説するデイリーニュース。">
-<title>Daily AI News</title>
+<meta name="description" content="AIの最新ニュースを日付別に保存。背景や実務への影響も解説します。">
+<title>Daily AI News｜AIニュース一覧</title>
 <style>
-:root{color-scheme:light;--bg:#f4f7fb;--panel:#fff;--line:#dce4ee;--text:#182538;--muted:#64748b;--accent:#087f8c;--blue:#315fbd}
+:root{color-scheme:light;--bg:#f4f7fb;--panel:#fff;--line:#dce4ee;--text:#182538;--muted:#64748b;--accent:#087f8c}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#e4f0f4 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.8 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:auto;padding:26px 20px 64px}
+a{color:inherit;text-decoration:none}.wrap{max-width:900px;margin:auto;padding:26px 20px 64px}
 header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 0 20px}
 .brand{font-size:14px;letter-spacing:.16em;font-weight:800}.brand span{color:var(--accent)}.tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:5px 10px;border-radius:99px}
-.hero{padding:48px 0 30px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.18em}
-.hero h1{font-size:clamp(32px,6vw,52px);line-height:1.2;margin:12px 0}.hero h1 span{color:var(--accent)}
-.hero p{color:var(--muted);max-width:700px;margin:0}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 34px}
-.stat,.article,.side-card{background:var(--panel);border:1px solid var(--line);border-radius:16px}
-.stat{padding:15px 18px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:19px;margin-top:3px}
-.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(230px,.8fr);gap:20px}
-.section-head{display:flex;justify-content:space-between;align-items:end;margin:0 0 14px}.section-head h2{font-size:19px;margin:0}.section-head small{color:var(--muted)}
-.article{padding:16px;margin-bottom:14px;box-shadow:0 3px 12px rgba(24,37,56,.04)}
-.article-visual{width:100%;display:block;border-radius:12px;overflow:hidden;background:#eaf1f8;margin-bottom:17px}
-.article-visual svg{display:block;width:100%;height:auto;max-height:220px}
-.meta{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:12px;flex-wrap:wrap}
-.pill{color:#087f8c;background:#e1f3f3;padding:3px 9px;border-radius:99px}
-.article h3{font-size:20px;line-height:1.5;margin:12px 0 8px}.article p{margin:8px 0;color:#526176}
-.article h4{font-size:14px;margin:17px 0 3px}.source{display:inline-block;color:var(--accent);font-size:13px;font-weight:700;margin:12px 12px 0 0}
-.side{display:grid;gap:14px;align-content:start}.side-card{padding:19px}.side-card h3{font-size:15px;margin:0 0 10px}
-.side-card p,.side-card li{font-size:13px;color:var(--muted)}.side-card ul{padding-left:18px;margin:8px 0}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0}
-@media(max-width:720px){.wrap{padding:18px 15px 48px}.layout{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:16px}.hero{padding-top:36px}.article{padding:13px}.article-visual svg{max-height:190px}}
+.hero{padding:52px 0 30px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.18em}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.2;margin:12px 0}.hero h1 span{color:var(--accent)}
+.hero p{color:var(--muted);max-width:680px;margin:0}
+.section{display:flex;justify-content:space-between;align-items:end;margin:28px 0 14px}.section h2{font-size:20px;margin:0}.section small{color:var(--muted)}
+.entry{display:flex;justify-content:space-between;gap:20px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:12px;box-shadow:0 3px 12px rgba(24,37,56,.04);transition:transform .15s,border-color .15s}
+.entry:hover{transform:translateY(-2px);border-color:#9cc9ca}.entry-main{min-width:0}.date{font-size:12px;color:var(--accent);font-weight:800;letter-spacing:.05em}
+.entry h3{font-size:18px;line-height:1.5;margin:6px 0}.entry p{font-size:13px;color:var(--muted);margin:0}
+.arrow{font-size:24px;color:var(--accent);flex:none}
+.note{margin-top:24px;padding:18px 20px;background:#eaf3f5;border-radius:14px;color:#526176;font-size:13px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:34px 0}
+@media(max-width:600px){.wrap{padding:18px 15px 48px}.hero{padding-top:38px}.entry{padding:16px;gap:10px}.entry h3{font-size:16px}.section{align-items:center}}
 </style>
 </head>
 <body><div class="wrap">
-<header><a class="brand" href="#"><span>AI</span> / DAILY NEWS</a><span class="tag">DAILY BRIEFING</span></header>
-<section class="hero"><div class="eyebrow">ARTIFICIAL INTELLIGENCE · DAILY UPDATE</div><h1>AIの動きを、<span>理解する。</span></h1><p>最新ニュースをただ並べるのではなく、何が起きたのか、なぜ重要なのか、開発や仕事にどう関係するのかを整理します。</p></section>
-<div class="stats"><div class="stat"><small>更新日</small><strong>2026.12.09</strong></div><div class="stat"><small>掲載カテゴリ</small><strong>AI NEWS ONLY</strong></div><div class="stat"><small>記事数</small><strong>3 ARTICLES</strong></div></div>
-<div class="layout"><main>
-<div class="section-head"><h2>今日のAIニュース</h2><small>2026年12月9日</small></div>
-
-<article class="article">
-<div class="article-visual" role="img" aria-label="暗号技術とAIの安全対策のイメージ"><svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="crypto" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18334d"/><stop offset="1" stop-color="#376b78"/></linearGradient></defs><rect width="760" height="250" rx="14" fill="url(#crypto)"/><g font-family="system-ui,sans-serif"><text x="32" y="39" fill="#b5e9df" font-size="16" font-weight="700" letter-spacing="2">CRYPTOGRAPHY SAFEGUARDS</text><rect x="70" y="78" width="170" height="112" rx="13" fill="#fff" fill-opacity=".12" stroke="#a8dcd5"/><path d="M126 126v-13a29 29 0 0 1 58 0v13" fill="none" stroke="#d8f2ec" stroke-width="6"/><rect x="119" y="124" width="72" height="48" rx="8" fill="#b7e8dd"/><circle cx="155" cy="145" r="6" fill="#21465a"/><path d="M155 151v10" stroke="#21465a" stroke-width="4"/><text x="155" y="215" text-anchor="middle" fill="#e4f3f1" font-size="14">暗号技術</text><path d="M260 134h80m-12-9 12 9-12 9" stroke="#c2eee5" stroke-width="3" fill="none"/><rect x="354" y="78" width="170" height="112" rx="13" fill="#fff" fill-opacity=".12" stroke="#a8dcd5"/><circle cx="439" cy="125" r="26" fill="none" stroke="#c6eee5" stroke-width="4"/><path d="M426 125l9 9 19-22" fill="none" stroke="#c6eee5" stroke-width="4"/><text x="439" y="170" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">AIの利用制限</text><path d="M544 134h70m-12-9 12 9-12 9" stroke="#c2eee5" stroke-width="3" fill="none"/><rect x="627" y="88" width="100" height="92" rx="13" fill="#fff" fill-opacity=".12" stroke="#a8dcd5"/><text x="677" y="127" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">安全性</text><text x="677" y="153" text-anchor="middle" fill="#d3e8e7" font-size="13">強化</text></g></svg></div>
-<div class="meta"><span class="pill">AI安全性・セキュリティ</span><span>2026.12.08</span><span>Anthropic</span><span class="pill">重要度：非常に高い</span></div>
-<h3>Anthropic、Claudeを広く使われる暗号技術の解読手法開発に使うことを禁止</h3>
-<p><strong>何が起きた？</strong><br>Anthropicは12月8日、利用ポリシーを更新し、Claudeを使って実世界で広く利用される暗号技術を破る新規・改良手法を開発したり、その安全性を支える数学的問題を解いたりすることを禁止しました。暗号標準や耐量子暗号、セキュア通信プロトコルへの攻撃研究が対象です。Claude Opus 5.5、Fable 5.2、Mythos 5.2に保護策を導入し、全顧客に適用するとしています。</p>
-<h4>なぜ重要？</h4><p>高度なAIの数学的能力が、暗号技術の安全性に影響し始めているためです。一方、Anthropicはアプリへの暗号化機能の追加や、暗号ライブラリのバグ修正、古い暗号設定の改善まで禁止するものではないと説明しています。正当な研究が誤って制限される可能性も認めています。</p>
-<h4>Webエンジニアとして押さえたいこと</h4><p>JavaのHTTPS/TLS、証明書、暗号ライブラリを独自判断で変更する必要はありません。利用中のライブラリやミドルウェアのサポート状況を把握し、推奨設定・更新情報に追従できる状態を保つことが大切です。</p>
-<a class="source" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener">出典：Anthropic公式 ↗</a>
-<a class="source" href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener">関連報道：TechCrunch ↗</a>
-</article>
-
-<article class="article">
-<div class="article-visual" role="img" aria-label="AIコーディングエージェントの生産性検証を示す図"><svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="agent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24365f"/><stop offset="1" stop-color="#487a8b"/></linearGradient></defs><rect width="760" height="250" rx="14" fill="url(#agent)"/><g font-family="system-ui,sans-serif"><text x="32" y="39" fill="#c7e9f2" font-size="16" font-weight="700" letter-spacing="2">CODING AGENT · FIELD STUDY</text><rect x="54" y="75" width="180" height="112" rx="12" fill="#fff" fill-opacity=".12" stroke="#b8dce8"/><text x="144" y="115" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">400人</text><text x="144" y="146" text-anchor="middle" fill="#d8e9ef" font-size="14">Claude Code提供群</text><path d="M254 130h55m-11-9 11 9-11 9" stroke="#c8e9ee" stroke-width="3" fill="none"/><rect x="323" y="75" width="180" height="112" rx="12" fill="#fff" fill-opacity=".12" stroke="#b8dce8"/><text x="413" y="115" text-anchor="middle" fill="#b9f0dd" font-size="28" font-weight="700">+14%</text><text x="413" y="146" text-anchor="middle" fill="#d8e9ef" font-size="14">研究プロジェクト着手</text><path d="M523 130h55m-11-9 11 9-11 9" stroke="#c8e9ee" stroke-width="3" fill="none"/><rect x="592" y="75" width="118" height="112" rx="12" fill="#fff" fill-opacity=".12" stroke="#b8dce8"/><text x="651" y="116" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">成果物</text><text x="651" y="145" text-anchor="middle" fill="#d8e9ef" font-size="13">差は不明確</text><text x="380" y="220" text-anchor="middle" fill="#d2e8ed" font-size="14">着手数の増加と、完成・品質の向上は別の指標</text></g></svg></div>
-<div class="meta"><span class="pill">AIエージェント・研究</span><span>2026.12.07</span><span>Anthropic</span><span class="pill">重要度：高</span></div>
-<h3>Anthropic、Claude Codeの生産性を400人の研究者への比較試験で検証</h3>
-<p><strong>何が起きた？</strong><br>Anthropicが、社会科学研究者を対象にした6か月間の無作為化比較試験の結果を公表しました。コーディングエージェントをまだ定期利用していなかった研究者のうち400人にClaude Codeへのアクセスを提供し、560人の対照群と比較しました。</p>
-<h4>なぜ重要？</h4><p>提供群は対照群より実証研究プロジェクトの着手数が14%多くなりました。一方、6か月時点で論文の投稿・公開数に有意な増加はなく、論文品質の自動評価にも明確な差は確認されませんでした。AIを使い始めることで着手は増えても、成果物の完成や品質向上まで自動的に実現するわけではないことを示す結果です。なお、対象はソフトウェア開発者ではなく、米国・カナダの定量社会科学研究者です。</p>
-<h4>Java・Spring開発への示唆</h4><p>AIに実装を依頼するだけでなく、要件整理、既存コード調査、テスト、レビューまで作業全体をどう変えるかが重要です。例えばSpring APIの改修なら、AIに影響範囲を調べさせ、人間が方針を確認してから実装・JUnit実行へ進めます。作業時間だけでなく、手戻りやレビュー時間、テスト品質も含めて効果を評価しましょう。</p>
-<a class="source" href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener">出典：Anthropic公式研究 ↗</a>
-<a class="source" href="https://www.anthropic.com/research/working-papers/2026-03" target="_blank" rel="noopener">研究論文 ↗</a>
-</article>
-
-<article class="article">
-<div class="article-visual" role="img" aria-label="AI向け半導体と計算基盤のイメージ"><svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26375d"/><stop offset="1" stop-color="#356d77"/></linearGradient></defs><rect width="760" height="250" rx="14" fill="url(#chip)"/><g font-family="system-ui,sans-serif"><text x="32" y="39" fill="#b9e8e2" font-size="16" font-weight="700" letter-spacing="2">AI HARDWARE INFRASTRUCTURE</text><rect x="285" y="70" width="190" height="135" rx="14" fill="#b9e9df" fill-opacity=".16" stroke="#c3eee5" stroke-width="3"/><rect x="320" y="100" width="120" height="75" rx="8" fill="#c4eee5" fill-opacity=".2" stroke="#d4f4ed"/><text x="380" y="145" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">AI CHIP</text><g stroke="#c3eee5" stroke-width="4"><path d="M305 57v13m28-13v13m28-13v13m28-13v13m28-13v13m28-13v13m28-13v13M305 205v13m28-13v13m28-13v13m28-13v13m28-13v13m28-13v13m28-13v13M270 92h15m-15 28h15m-15 28h15m-15 28h15m190-84h15m-15 28h15m-15 28h15m-15 28h15"/></g><text x="380" y="240" text-anchor="middle" fill="#d9efeb" font-size="14">半導体・省電力化・計算資源</text></g></svg></div>
-<div class="meta"><span class="pill">企業動向・AIインフラ</span><span>2026.12.08</span><span>英国政府</span><span class="pill">重要度：高</span></div>
-<h3>英国政府、AI向け先端コンピューティングに6か月で3億ポンド超を投資</h3>
-<p><strong>何が起きた？</strong><br>英国政府はAI Hardware Planの一環として、2026年6月以降の6か月で3億ポンド超の投資を実施したと発表しました。英国の半導体スタートアップ支援、省電力・セキュアなAIハードウェア研究、人材育成などが含まれます。OLIX、Fractile、Lumai向けの1億4,000万ポンド超の政府契約や、AI計算基盤・研究設備への支援も発表されています。</p>
-<h4>なぜ重要？</h4><p>AIの進歩はモデルの性能だけでなく、GPUや専用半導体、メモリ、電力、データセンターなどの計算基盤に左右されます。英国はAIモデルの利用だけでなく、AIを動かすハードウェアや供給網を国内で育てようとしています。</p>
-<h4>開発者として押さえたいこと</h4><p>JavaやSpringの実装を直接変えるニュースではありませんが、業務システムにAIを組み込む際は、クラウドAPIを使うか、社内環境でモデルを動かすか、推論コスト・速度・データ機密性を踏まえて選ぶ必要があります。計算基盤の多様化は、将来のAIサービスの価格や選択肢にも関係します。</p>
-<a class="source" href="https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware" target="_blank" rel="noopener">出典：英国政府公式 ↗</a>
-<a class="source" href="https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future" target="_blank" rel="noopener">関連発表：英国政府 ↗</a>
-</article>
-</main>
-<aside class="side">
-<section class="side-card"><h3>今日の重要ポイント 3つ</h3><ul><li>Anthropicが暗号解読手法の開発へのClaude利用を禁止し、安全策を強化。</li><li>Claude Codeの比較試験では研究着手数が14%増えた一方、論文の完成数・品質には明確な差がなかった。</li><li>英国がAI半導体・計算基盤に3億ポンド超を投資。AI競争はハードウェアにも広がる。</li></ul></section>
-<section class="side-card"><h3>このサイトについて</h3><p>AI関連のニュースのみを掲載します。仮想通貨や一般ITニュースは扱いません。</p><p>公開日・事実関係は公式発表を優先し、報道機関の情報と照合しています。企業自身の評価値や研究結果は、その出所と対象範囲を明記します。</p></section>
-</aside></div>
-<footer>DAILY AI NEWS · Curated for learning</footer></div></body></html>
+<header><a class="brand" href="./"><span>AI</span> / DAILY NEWS</a><span class="tag">NEWS ARCHIVE</span></header>
+<section class="hero"><div class="eyebrow">ARTIFICIAL INTELLIGENCE · DAILY ARCHIVE</div><h1>AIの動きを、<span>蓄積する。</span></h1><p>毎日のAIニュースを日付別に保存しています。気になる日の記事を開いて、ニュースの背景・重要性・開発実務への影響を確認できます。</p></section>
+<div class="section"><h2>ニュース一覧</h2><small>新しい日付が上に追加されます</small></div>
+<a class="entry" href="./archive/2026-12-09.html"><div class="entry-main"><div class="date">2026.12.09 · 3 ARTICLES</div><h3>AIニュース｜暗号技術の安全策、Claude Codeの実証研究、AIハードウェア投資</h3><p>Anthropicのポリシー変更／Claude Codeの比較試験／英国のAI計算基盤投資</p></div><span class="arrow">›</span></a>
+<div class="note"><strong>アーカイブについて</strong><br>2026年12月9日分から日付別の保存を開始しました。これからの更新では、既存記事を上書きせず、新しい日付の記事ページを追加していきます。過去に配信した記事のうち、保存ページがまだ作成されていない分は、確認できた内容から順次追加します。</div>
+<footer>DAILY AI NEWS · Curated for learning</footer>
+</div></body></html>
