@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f7fb"><title>AIニュース｜2026年12月11日</title>
+<style>
+:root{color-scheme:light;--bg:#f4f7fb;--panel:#fff;--line:#dce4ee;--text:#182538;--muted:#64748b;--accent:#087f8c;--blue:#2458a6;--green:#14734b;--amber:#9a5b08}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.85 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:900px;margin:auto;padding:22px 20px 64px}a{color:var(--blue);text-decoration:none}header{border-bottom:1px solid var(--line);padding:8px 0 18px;display:flex;justify-content:space-between}.brand{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--text)}.brand b{color:var(--accent)}.hero{padding:42px 0 24px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.16em}.hero h1{font-size:clamp(29px,5vw,42px);margin:10px 0}.meta{color:var(--muted);font-size:13px}.lead{font-size:16px;max-width:760px;color:#42536a}.summary{background:#eaf3f5;border-radius:14px;padding:17px 20px;margin:22px 0}h2{font-size:21px;margin:32px 0 12px}.news{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin:14px 0;box-shadow:0 3px 12px rgba(24,37,56,.035)}.news h3{font-size:19px;line-height:1.5;margin:8px 0}.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.badge{font-size:11px;font-weight:800;border-radius:99px;padding:3px 9px;background:#fff0d8;color:var(--amber)}.badge.high{background:#e5f3eb;color:var(--green)}.date{font-size:12px;color:var(--muted)}.news p{margin:10px 0}.news h4{font-size:14px;margin:18px 0 2px;color:#334b63}.impact{background:#f4f8fb;border-left:3px solid var(--accent);padding:10px 14px;margin-top:12px;font-size:14px}.end{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px;margin-top:28px}.end li{margin:7px 0}footer{text-align:center;color:var(--muted);font-size:12px;padding:30px 0}@media(max-width:600px){.wrap{padding:16px 14px 45px}.news{padding:17px}.news h3{font-size:17px}}
+</style></head><body><main class="wrap">
+<header><a class="brand" href="../"><b>AI</b> / DAILY NEWS</a><a href="../">← ニュース一覧</a></header>
+<section class="hero"><div class="eyebrow">DAILY BRIEFING · FRIDAY</div><h1>AIニュース</h1><div class="meta">2026年12月11日（金）｜前回配信以降の更新を中心に厳選</div><p class="lead">今日はAI安全性の実務指針、AIエージェントによる決済、AIを使った物理設計の3分野に注目。特に「AIに何を実行させ、人間がどこで介入するか」が共通テーマです。</p></section>
+<div class="summary"><b>今日の注目テーマ</b><ul><li>英国AISIが高度AIの監視・リスク記録などの技術的ベストプラクティス草案を公開。</li><li>AWS AgentCore paymentsがStripe、PayPal、Amazon Payを使ったエージェント決済に対応。</li><li>OpenAIがマツダとの協業で、複数AIエージェントによる車両設計最適化の事例を公開。</li></ul></div>
+<h2>🛡️ AIの安全性・ガバナンス</h2>
+<article class="news"><div class="chips"><span class="badge high">重要度：高</span><span class="date">公開日：2026年12月10日</span></div><h3>英国AI Security Institute、高度AI開発の安全性に関する技術指針の草案を公開</h3>
+<p><b>何が起きた？</b><br>英国のAI Security Institute（AISI）が、最先端AIの開発者向けに3つの任意の技術的ベストプラクティスを公表しました。対象は、①高リスクな内部利用の監視、②AIによる研究開発の自動化状況の透明性、③重大な活動に関するリスクの記録です。Anthropic、Google DeepMind、Meta、OpenAIなどとの対話を踏まえた初版で、法的拘束力や新たな義務を設けるものではありません。</p>
+<h4>なぜ重要？</h4><p>AIの性能向上だけでなく、異常を検知して止められるか、開発速度やリスクを外部に説明できるかが国際的な議論になっています。今後の規制・調達基準・企業内ガバナンスの土台になる可能性があります。</p>
+<h4>エンジニア実務への影響</h4><p>業務アプリにAIを組み込む場合も、入力・出力の記録、権限、異常時の停止、人間による確認を設計しておくことが重要です。例えばSpring APIからAIを呼び出す処理では、AIの回答をそのままDB更新に使わず、検証と承認を挟む構成が考えられます。</p>
+<div class="impact"><b>実務での例：</b>AIが申請内容を判定した場合、判定理由と参照情報をログに残し、一定条件では人間の承認がなければ確定APIを実行できないようにする。</div>
+<h4>今後の注目点</h4><p>草案への各国・企業からの意見、G20での議論、任意指針が各社の安全評価や調達要件にどう反映されるか。</p>
+<p>情報源：<a href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice" target="_blank" rel="noopener">英国政府公式発表（12月10日）</a> ／ <a href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices" target="_blank" rel="noopener">AISI技術解説</a> ／ <a href="https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/" target="_blank" rel="noopener">Reuters報道</a></p></article>
+<h2>🛒 AIエージェントと業務サービス</h2>
+<article class="news"><div class="chips"><span class="badge high">重要度：高</span><span class="date">公開日：2026年12月9日</span></div><h3>AWS、AgentCore paymentsをエージェント決済に拡張。Stripe・PayPal・Amazon Payに対応</h3>
+<p><b>何が起きた？</b><br>Amazon Bedrock AgentCore paymentsが、買い物エージェントの会話内で決済を完了できる機能に対応しました。加盟店側のエージェントが商品を探してカートを作成し、購入者が内容と金額を確認・承認した後、Stripe、PayPal、Amazon Payを通じて支払います。購入者の承認額を超えて請求できない仕組みを提供するとAWSは説明しています。</p>
+<h4>なぜ重要？</h4><p>AIが商品を推薦する段階から、購入手続きまで実行する「エージェント型コマース」へ進んでいます。決済のような高リスク操作では、本人の明示的な承認と金額の固定が重要です。</p>
+<h4>エンジニア実務への影響</h4><p>Web開発でAIエージェントに注文APIを使わせる場合、商品検索やカート作成と、注文確定・決済を分離する設計が参考になります。確定処理には本人確認、金額再確認、二重実行防止（冪等性）、監査ログが必要です。</p>
+<div class="impact"><b>実務での例：</b>AIが注文内容を作成しても、Spring側では注文確定APIを呼ぶ直前に利用者の承認トークンを検証し、承認済みの金額・商品だけを処理する。</div>
+<h4>今後の注目点</h4><p>対応決済事業者の拡大、返金・キャンセルへの対応、不正利用対策、購入者承認のUXと責任分界。</p>
+<p>情報源：<a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/" target="_blank" rel="noopener">AWS公式発表</a> ／ <a href="https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/" target="_blank" rel="noopener">AWS技術解説</a></p></article>
+<h2>🏭 AI研究開発・実世界への応用</h2>
+<article class="news"><div class="chips"><span class="badge">重要度：中</span><span class="date">公開日：2026年12月9日</span></div><h3>OpenAIとマツダ、AIエージェントを使った車両部品・空力設計の協業成果を公開</h3>
+<p><b>何が起きた？</b><br>OpenAIはマツダとの協業事例を公開。AIエージェントが設計ツール上で部品形状を生成し、メッシュ作成や衝突シミュレーションを実行、結果を見て次の設計を試す反復作業を行いました。空力設計では複数のエージェントチームが異なる変更案を探索し、結果を共有して組み合わせました。OpenAIの報告では、特定のシミュレーション条件下で改善案が得られた一方、局所的な改善が車両全体の空気抵抗を悪化させるケースも確認されています。</p>
+<h4>なぜ重要？</h4><p>AIが文章やコードを生成するだけでなく、専門ソフトを操作し、シミュレーション結果を根拠に設計を反復する事例です。また、部分最適と全体最適が異なること、近似モデルの予測を実際の物理シミュレーションで検証する必要性も示しています。</p>
+<h4>エンジニア実務への影響</h4><p>一般的なWeb開発にそのまま適用できる話ではありませんが、「AIが変更案を作る→テストやシミュレーションで評価→結果から次の案を作る」という開発ループは共通します。例えばAIにコード修正を任せる場合も、テスト結果を確認してから次の修正へ進ませる考え方です。</p>
+<h4>今後の注目点</h4><p>実機試験での再現性、AIが提案した設計の検証責任、近似モデルの誤差をどう管理するか、他の工学分野への展開。</p>
+<p>情報源：<a href="https://openai.com/ja-JP/index/mazda-openai-automotive-design-astra/" target="_blank" rel="noopener">OpenAI公式・日本語記事（12月9日）</a> ／ <a href="https://openai.com/index/mazda-openai-automotive-design-astra/" target="_blank" rel="noopener">OpenAI公式・詳細説明</a></p></article>
+<h2>📌 今日の重要ポイント3つ</h2><section class="end"><ol><li><b>AIの安全性は監視・停止・記録まで含めて考える。</b> 英国AISIの草案は、その実務的な論点を整理した。</li><li><b>AIエージェントが決済などの実行段階へ進む。</b> 承認、金額固定、冪等性、監査が不可欠。</li><li><b>AIは専門ツールを使った反復的な設計にも進出。</b> 生成結果をテスト・シミュレーションで検証する仕組みが重要。</li></ol></section>
+<p class="meta">※公開日と内容は公式発表を基準にし、英国の政策動向はReutersでも照合しました。今日の配信では、前回配信後に確認できた関連性の高い更新を3件に絞っています。</p>
+<footer>DAILY AI NEWS · 2026.12.11</footer></main></body></html>
