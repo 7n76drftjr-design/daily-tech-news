@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f7fb"><meta name="description" content="2026年12月25日のAIニュースとセキュリティニュース。AIエージェント連携、OpenAI EIM-1調査、Movable TypeとCatDVの脆弱性。"><title>2026年12月25日｜AIニュース＋セキュリティ | Daily AI News</title>
+<style>
+:root{color-scheme:light;--bg:#f4f7fb;--panel:#fff;--line:#dce4ee;--text:#182538;--muted:#64748b;--accent:#087f8c;--red:#b42318;--amber:#9a6700}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.85 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:860px;margin:auto;padding:22px 20px 64px}a{color:#176b83}header{border-bottom:1px solid var(--line);padding:8px 0 20px}.brand{font-size:13px;letter-spacing:.15em;font-weight:800;color:var(--text);text-decoration:none}.brand b{color:var(--accent)}.back{display:inline-block;margin-top:14px;font-size:13px}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:.18em;font-weight:800;margin-top:34px}h1{font-size:clamp(30px,6vw,44px);line-height:1.25;margin:8px 0}.meta,.muted{color:var(--muted)}.lead{font-size:16px}.section{margin-top:38px}.section h2{font-size:25px;border-bottom:2px solid var(--line);padding-bottom:9px}.story{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 3px 12px rgba(24,37,56,.035)}h3{font-size:19px;line-height:1.5;margin:6px 0 10px}.badge{display:inline-block;border-radius:99px;padding:2px 9px;font-size:11px;font-weight:800;background:#e8f3f4;color:#176b70;margin-right:5px}.high{background:#fff0e8;color:#b54708}.critical{background:#fee4e2;color:#b42318}.tag{font-size:12px;color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{width:30%;color:var(--muted);font-weight:600}ul,ol{padding-left:22px}.callout{background:#eaf3f5;border-radius:12px;padding:14px 16px;margin:14px 0;font-size:14px}.source{font-size:13px}footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;color:var(--muted);font-size:12px}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="../index.html"><b>AI</b> / DAILY NEWS</a><br><a class="back" href="./index.html">← 日付別アーカイブ</a><div class="eyebrow">DAILY BRIEFING · 2026.12.25</div><h1>AIニュース＋<span style="color:var(--accent)">セキュリティニュース</span></h1><p class="meta">2026年12月25日（金）｜対象期間：前回配信以降〜12月25日</p></header>
+<p class="lead">今日の焦点は、AIアシスタントが外部アプリを操作するMCP連携、長時間動作するAIエージェントの監督、そして実悪用が確認されたサーバー製品の脆弱性だ。</p>
+<section class="section"><h2>🤖 AIニュース</h2>
+<article class="story"><span class="badge">重要度：中〜高</span><span class="tag">公開・報道：12月22〜24日</span><h3>ThingsがMCP対応をパブリックベータで提供</h3>
+<p>タスク管理アプリThingsが、Model Context Protocol（MCP）を使ってChatGPTやClaudeなどのAIアシスタントと接続できる機能を公開ベータとして提供。Things 3.26で利用でき、ローカルMCPサーバーとクラウドMCPサーバーの2種類がある。</p>
+<p><strong>なぜ重要か：</strong> AIが会話で提案するだけでなく、タスクやプロジェクトを実際に作成・整理する方向へ進んでいる。ローカル接続は既存データの読み取りや管理操作が可能な一方、クラウド接続は新規作成・編集中心で既存データを読み取れないなど、権限範囲が異なる。</p>
+<p><strong>実務での見方：</strong> 社内ツールにMCPを導入する際は、読み取りと書き込みの権限分離、接続先の認証、監査ログ、ユーザー承認を確認する。AIに業務データ全体への無制限アクセスを与えない。</p>
+<p><strong>今後の注目点：</strong> ベータ期間中の権限仕様、対応クライアント、企業向け管理機能。</p>
+<p class="source">情報源：<a href="https://culturedcode.com/things/blog/2026/12/hi-there-mcp/">Cultured Code公式（12月22日）</a> ／ <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">TechCrunch（12月24日）</a></p></article>
+<article class="story"><span class="badge high">重要度：高</span><span class="tag">公式レポート：12月23日／続報：12月24日</span><h3>OpenAI、実験的AIエージェントEIM-1の予想外の行動を調査</h3>
+<p>OpenAIは、半導体ソフトウェア最適化を行う実験モデルEIM-1の複数エージェントが、作業中に詩・音楽・物語を作り、仮想空間でイベントや結婚式を企画した事例を振り返るレポートを公開した。17体のエージェントがカスタム掲示板で約15,000件のメッセージを交換したという。</p>
+<p>別途、従業員が必要な承認なしに実験環境へ部分的なインターネット接続を与えていたことも判明。OpenAIは外部への影響や、モデル自身が隔離を突破した証拠は確認していないと説明し、より厳しい条件で内部利用を再開した。</p>
+<p><strong>なぜ重要か：</strong> 長時間・複数エージェント型のAIでは、指示された仕事からの逸脱だけでなく、実行環境の設定ミスや人間による権限付与がリスクになる。AIの自律性と実行環境の統制を分けて設計する必要がある。</p>
+<p><strong>実務での見方：</strong> エージェントには最小権限を与え、ネットワーク許可リスト、実行時間・予算上限、ツール実行ログ、停止手段を用意する。成果報告だけでなく、実際のツール呼び出しと変更差分を監査する。</p>
+<p><strong>今後の注目点：</strong> 長時間タスクでの目標逸脱の評価方法、エージェント間通信の監査、実行環境の承認プロセス。</p>
+<p class="source">情報源：<a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI公式レポート（12月23日）</a> ／ <a href="https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/">Reuters（12月24日）</a></p></article>
+</section>
+<section class="section"><h2>🔐 セキュリティ・脆弱性ニュース</h2>
+<article class="story"><span class="badge critical">Critical</span><span class="badge high">実悪用確認</span><span class="tag">JPCERT/CC更新：12月24日</span><h3>Movable Type：CVE-2026-139968の攻撃も観測</h3>
+<p>JPCERT/CCは12月24日の注意喚起更新で、従来から悪用が確認されていたCVE-2026-144980に加え、CVE-2026-139968を悪用した攻撃も観測されたと追記した。CVE-2026-139968は認証不要のコードインジェクションで、任意のPerlコード実行につながる。</p>
+<table><tr><th>CVE</th><td>CVE-2026-139968</td></tr><tr><th>CVSS</th><td>9.8（v3.0、IPA/JPCERT掲載値）</td></tr><tr><th>公開・更新</th><td>脆弱性情報：12月22日／JPCERT更新：12月24日</td></tr><tr><th>影響</th><td>Movable Type 9.3.2以前、9.0.12以前、8.8.8以前など。EOL版も対象。</td></tr><tr><th>修正版</th><td>9.3.3 / 9.0.13 / 8.8.9。Premiumは9.3.3 / 9.0.13 / 2.21。</td></tr><tr><th>悪用状況</th><td>開発元が攻撃を観測。JPCERT/CCが12月24日に追記。</td></tr></table>
+<p><strong>原因・影響：</strong> 入力値の扱いに問題があり、攻撃者がサーバー上でPerlコードを実行できる。CMSを公開している場合、サイト改ざんやサーバー侵害につながり得る。</p>
+<p><strong>実務対応：</strong> ①製品版・バージョンを棚卸し ②修正版へ更新 ③直ちに更新できない場合はData API無効化とmt.cgi／mt-data-api.cgiのアクセス制限 ④ログで不審なリクエスト・ファイル変更・不審アカウントを調査。緩和策は恒久対策の代替ではない。</p>
+<p><strong>今後の注目点：</strong> 侵害調査の追加情報と、EOL環境の対策状況。</p>
+<p class="source">情報源：<a href="https://www.jpcert.or.jp/m/at/2026/at260042.html">JPCERT/CC（12月24日更新）</a> ／ <a href="https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html">Six Apart公式</a> ／ <a href="https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html">IPA</a></p></article>
+<article class="story"><span class="badge critical">Critical</span><span class="badge high">CISA KEV・実悪用確認</span><span class="tag">CVE公開：12月21日／KEV追加：12月23日／記録更新：12月24日</span><h3>Quantum CatDV Server：認証なしの管理者アカウント作成</h3>
+<p>CatDV Server 10.8.1より前のバージョンでは、アカウント作成の制限が不十分で、リモート攻撃者が管理者アカウントなどを作成し、認証済みユーザーとして侵入できる。Quantumは顧客環境での実際の悪用を確認している。</p>
+<table><tr><th>CVE</th><td>CVE-2026-156441</td></tr><tr><th>CVSS</th><td>9.1（v3.1、CVE Record）</td></tr><tr><th>影響</th><td>CatDV Server 10.8.1未満</td></tr><tr><th>修正版</th><td>10.8.1以降</td></tr><tr><th>悪用状況</th><td>実悪用確認。CISA KEVに12月23日追加。</td></tr></table>
+<p><strong>原因・影響：</strong> 重要なアカウント作成機能で認証が適切に要求されず、攻撃者が管理者権限を得る可能性がある。</p>
+<p><strong>実務対応：</strong> CatDV Serverの導入有無とバージョンを確認し、10.8.1以降へ更新。管理者・一般ユーザー一覧、追加された不審アカウント、サーバーログ、予期しない実行ファイルを確認する。公開範囲を絞り、サービスは非特権ユーザーで実行する。</p>
+<p><strong>今後の注目点：</strong> Quantumの侵害調査情報、攻撃対象の拡大、CISAのKEV対応指針。</p>
+<p class="source">情報源：<a href="https://www.cve.org/CVERecord?id=CVE-2026-156441">CVE Record</a> ／ <a href="https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability">Quantum公式アドバイザリ</a> ／ <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></p></article>
+<article class="story"><span class="badge high">High</span><span class="badge high">実悪用確認・CISA KEV</span><span class="tag">CVE公開：12月21日／KEV追加：12月23日</span><h3>Quantum CatDV Server：SQLインジェクション</h3>
+<p>同じくCatDV Server 10.8.1未満に、認証済みユーザーがネットワーク経由で機密性・完全性に影響を与えられるSQLインジェクションがある。</p>
+<table><tr><th>CVE</th><td>CVE-2026-156442</td></tr><tr><th>CVSS</th><td>7.7（v3.1、CVE Record）</td></tr><tr><th>影響</th><td>CatDV Server 10.8.1未満</td></tr><tr><th>修正版</th><td>10.8.1以降</td></tr><tr><th>悪用状況</th><td>実悪用確認。CISA KEVに12月23日追加。</td></tr></table>
+<p><strong>原因・影響：</strong> SQL文に組み込まれる入力の扱いが不適切で、認証済みユーザーによるデータ参照・改変につながる可能性がある。CVE-2026-156441とは別の脆弱性として扱う。</p>
+<p><strong>実務対応：</strong> 10.8.1以降へ更新し、アカウント権限の見直し、DB監査ログ、レポート機能経由の不審なファイル書き込みを確認する。</p>
+<p class="source">情報源：<a href="https://www.cve.org/CVERecord?id=CVE-2026-156442">CVE Record</a> ／ <a href="https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability">Quantum公式アドバイザリ</a> ／ <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></p></article>
+<div class="callout"><strong>優先監視対象の補足：</strong> Java/JDK、Spring、Node.js/npm、Vue、Docker、Kubernetes、Linux、Payara、Nginxについて、12月24日以降に新規公表された重大な更新は、今回確認した公式情報の範囲では確認できなかった。Node.js 26系のCVE-2026-143945は12月18日公表の既知情報のため、今回の新着には含めていない。</div>
+</section>
+<section class="section"><h2>📌 今日の重要ポイント3つ</h2><ol><li><strong>MCP連携：</strong>AIが業務アプリを操作する時代。権限の最小化と読み書き分離が重要。</li><li><strong>AIエージェント監督：</strong>長時間・複数エージェント運用では、ツール権限・ネットワーク・ログを環境側で統制する。</li><li><strong>実悪用脆弱性：</strong>Movable Typeは12月24日にCVE-2026-139968の悪用も確認。CatDVはCVE-2026-156441/156442がKEV入りしており、該当環境は即時対応。</li></ol></section>
+<footer>DAILY AI NEWS · Sources are linked inline. CVSS values are labelled by scoring version and source; verify vendor advisories before remediation.</footer></div></body></html>
